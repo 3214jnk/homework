@@ -7,7 +7,7 @@ public class CallNotification extends Notification {
 	}
 	
 	public void send() {
-		System.out.println("電話：" + getRecipient() + " に「" + getMessage() + "」");
+		System.out.println("電話番号：" + getRecipient() + " に「" + getMessage() + "」");
 	}
 
 }
