@@ -1,8 +1,8 @@
 package java_homework.notification;
 
-public class TelNotification extends Notification {
+public class CallNotification extends Notification {
 
-	public TelNotification(String recipient, String message) {
+	public CallNotification(String recipient, String message) {
 		super(recipient, message);
 	}
 	
